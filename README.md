@@ -34,7 +34,7 @@
 
 ## 🚀 About Me
 
-- 🎓 4-th-year student of **Applied Software Engineering** at the **Faculty of Technical Sciences, University of Novi Sad**
+- 🎓 4th-year student of **Applied Software Engineering** at the **Faculty of Technical Sciences, University of Novi Sad**
 - 📍 Based in **Novi Sad, Serbia**
 - 💻 Focused on **desktop application development** (WPF / MVVM) and **modern web frontends** (React + TypeScript)
 - 🔌 Experience with **industrial communication protocols** (Modbus RTU/TCP), real-time systems, and distributed client-server architectures
